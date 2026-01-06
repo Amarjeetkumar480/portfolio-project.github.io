@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amarjeet Kumar | AI & ML Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body{background:#0f172a;color:#e5e7eb;overflow-x:hidden}
+
+/* HERO */
+header{
+height:100vh;
+background:linear-gradient(135deg,#020617,#1e293b);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+overflow:hidden
+}
+
+.tech{
+position:absolute;
+width:60px;
+height:60px;
+opacity:.2;
+animation:float 6s ease-in-out infinite
+}
+.tech:nth-child(1){top:15%;left:10%}
+.tech:nth-child(2){top:65%;left:15%;animation-delay:2s}
+.tech:nth-child(3){top:20%;right:12%;animation-delay:4s}
+.tech:nth-child(4){top:70%;right:15%;animation-delay:1s}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-30px)}
+100%{transform:translateY(0)}
+}
+
+header h1{font-size:3.2rem;color:#38bdf8}
+header h2{margin-top:10px;color:#a5f3fc}
+
+.btns{margin-top:30px}
+.btn{
+padding:12px 26px;
+margin:10px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s
+}
+.primary{background:#38bdf8;color:#020617}
+.outline{border:2px solid #38bdf8;color:#38bdf8}
+.btn:hover{transform:scale(1.1)}
+
+/* SECTIONS */
+section{
+max-width:950px;
+margin:80px auto;
+padding:20px;
+opacity:0;
+transform:translateY(50px);
+transition:1s
+}
+section.active{
+opacity:1;
+transform:translateY(0)
+}
+
+h2{
+font-size:2rem;
+border-left:5px solid #38bdf8;
+padding-left:15px;
+margin-bottom:20px
+}
+p{line-height:1.7;color:#cbd5f5}
+
+/* SKILLS */
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px
+}
+.skill{
+background:#1e293b;
+padding:15px;
+border-radius:12px;
+text-align:center;
+transition:.3s
+}
+.skill:hover{
+background:#38bdf8;
+color:#020617;
+transform:translateY(-6px)
+}
+
+/* PROJECTS */
+.project{
+background:#1e293b;
+padding:22px;
+border-radius:14px;
+margin-top:25px;
+transition:.3s
+}
+.project h3{color:#38bdf8}
+.project:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 12px 30px rgba(56,189,248,.35)
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+color:#94a3b8
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img class="tech" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><circle cx='30' cy='30' r='30' fill='%2338bdf8'/></svg>">
+<img class="tech" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><rect width='60' height='60' fill='%2338bdf8'/></svg>">
+<img class="tech" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><polygon points='30,0 60,60 0,60' fill='%2338bdf8'/></svg>">
+<img class="tech" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><circle cx='30' cy='30' r='15' fill='%2338bdf8'/></svg>">
+
+<h1>Amarjeet Kumar</h1>
+<h2 id="typing"></h2>
+
+<div class="btns">
+<a href="#projects" class="btn primary">View Projects</a>
+<a href="https://github.com/amarjeetkumar480" target="_blank" class="btn outline">GitHub</a>
+</div>
+</header>
+
+<section>
+<h2>Professional Objective</h2>
+<p>PGDCA Post Graduate with 6-month internship in AI & ML. Interested in Computer Vision, Object Detection and Web Scraping.</p>
+</section>
+
+<section>
+<h2>Technical Skills</h2>
+<div class="skills">
+<div class="skill">Python</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">Machine Learning</div>
+<div class="skill">Deep Learning</div>
+<div class="skill">OpenCV</div>
+<div class="skill">TensorFlow</div>
+<div class="skill">Web Scraping</div>
+<div class="skill">Flask</div>
+<div class="skill">Git & GitHub</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project">
+<h3>Face Detection System</h3>
+<p>Real-time face detection using OpenCV and deep learning.</p>
+</div>
+
+<div class="project">
+<h3>Object Detection (YOLO)</h3>
+<p>Detected people, vehicles and objects from images and videos.</p>
+</div>
+
+<div class="project">
+<h3>Fire & Violence Detection</h3>
+<p>AI surveillance system for safety using deep learning.</p>
+</div>
+
+<div class="project">
+<h3>News Web Scraping</h3>
+<p>Extracted latest news using BeautifulSoup & Requests.</p>
+</div>
+</section>
+
+<!-- CONTACT ME SECTION (ADDED ONLY) -->
+<section id="contact">
+<h2>Contact Me</h2>
+<p>
+<strong>Email:</strong> <a href="mailto:kumaramarp9@gmail.com" style="color:#38bdf8">kumaramarp9@gmail.com</a><br><br>
+<strong>LinkedIn:</strong> <a href="https://linkedin.com/in/amarjeet" target="_blank" style="color:#38bdf8">linkedin.com/in/amarjeet</a><br><br>
+<strong>GitHub:</strong> <a href="https://github.com/amarjeet" target="_blank" style="color:#38bdf8">github.com/amarjeet</a>
+</p>
+</section>
+
+<footer>
+© 2025 Amarjeet Kumar | AI & ML Portfolio
+</footer>
+
+<script>
+const text="AI & Machine Learning Developer";
+let i=0;
+const typing=document.getElementById("typing");
+function type(){
+if(i<text.length){
+typing.textContent+=text.charAt(i);
+i++;
+setTimeout(type,80)
+}}
+type();
+
+const sections=document.querySelectorAll("section");
+window.addEventListener("scroll",()=>{
+sections.forEach(s=>{
+if(s.getBoundingClientRect().top<window.innerHeight-120){
+s.classList.add("active")
+}})
+});
+</script>
+
+</body>
+</html>
